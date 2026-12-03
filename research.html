@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>研究領域 Research | 先進材料與能源工程實驗室</title>
+  <link rel="icon" href="logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <div class="topbar">
+    <div class="topbar-inner">
+      <span class="label"><span class="dot">·</span>國立成功大學 · 工程科學系<span class="dot">·</span>NATIONAL CHENG KUNG UNIVERSITY · DEPT. OF ENGINEERING SCIENCE</span>
+      <span class="label">2026 年 11 月更新<span class="dot">·</span>UPDATED NOVEMBER 2026</span>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="header-bar">
+      <a class="brand" href="index.html">
+        <span class="brand-mark"><img src="logo.svg" alt="先進材料與能源工程實驗室 logo"></span>
+        <span class="brand-text">
+          <span class="zh">先進材料與能源工程實驗室</span>
+          <span class="en">Advanced Materials &amp; Energy Eng. Lab</span>
+        </span>
+      </a>
+      <button class="nav-toggle" aria-label="選單" onclick="document.getElementById('nav').classList.toggle('open')">☰</button>
+      <nav class="nav" id="nav">
+        <a class="nav-item" href="news.html"><span class="zh">最新動態</span><span class="en">News</span></a>
+        <a class="nav-item active" href="research.html"><span class="zh">研究領域</span><span class="en">Research</span></a>
+        <a class="nav-item" href="publications.html"><span class="zh">研究成果</span><span class="en">Publications</span></a>
+        <div class="nav-item has-sub">
+          <a href="members.html" style="display:flex;flex-direction:column;align-items:center;"><span class="zh">實驗室成員</span><span class="en">Members</span></a>
+          <ul class="submenu">
+            <li><a href="students.html"><span class="zh">在學學生</span><span class="en">Students</span></a></li>
+            <li><a href="alumni.html"><span class="zh">畢業校友</span><span class="en">Alumni</span></a></li>
+          </ul>
+        </div>
+        <a class="nav-item" href="aboutme.html"><span class="zh">主持人</span><span class="en">Director</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero-x">
+    <svg class="lattice" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <defs>
+        <pattern id="grid-fine" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0 H0 V26" fill="none" stroke="#d3dae2" stroke-width="1"/></pattern>
+        <pattern id="grid-bold" width="130" height="130" patternUnits="userSpaceOnUse"><rect width="130" height="130" fill="url(#grid-fine)"/><path d="M130 0 H0 V130" fill="none" stroke="#c2ccd6" stroke-width="1.3"/></pattern>
+      </defs>
+      <rect width="100%" height="100%" fill="url(#grid-bold)"/>
+    </svg>
+    <div class="hero-x-inner">
+      <div class="hero-left">
+        <div class="hero-eyebrow reveal"><span class="dot"></span> 光能與熱能的材料工程 · LIGHT &amp; HEAT ENERGY MATERIALS</div>
+        <h1 class="reveal">研究<span class="accent">領域</span></h1>
+        <p class="hero-sub reveal">Research.</p>
+        <p class="lead reveal">實驗室以觸媒科學為核心，發展兩大研究主軸：以光觸媒進行光能轉換，以及以<span class="nw">輻射冷卻材料</span>進行被動式散熱，並延伸至環境催化與能源材料的應用。Centred on catalysis, the lab develops two pillars — photocatalytic light-energy conversion and radiative-cooling passive heat management.</p>
+      </div>
+
+      <!-- Right: mechanism diagrams (crossfade) -->
+      <div class="hero-visual">
+        <div class="diagram-stack reveal">
+        <!-- FIG.1 · passive daytime radiative cooling (PDRC) -->
+        <svg class="hero-diagram diagram-a" viewBox="0 0 460 470" fill="none" aria-hidden="true"
+             font-family="'Space Mono', ui-monospace, monospace">
+          <defs>
+            <marker id="ah-blue" markerWidth="9" markerHeight="9" refX="6.5" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M1,1 L8,4.5 L1,8 Z" fill="#1E63C6"/></marker>
+            <marker id="ah-yellow" markerWidth="9" markerHeight="9" refX="6.5" refY="4.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M1,1 L8,4.5 L1,8 Z" fill="#E0A100"/></marker>
+            <pattern id="hatch" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="9" stroke="#9db4dd" stroke-width="1"/></pattern>
+          </defs>
+          <text x="230" y="26" text-anchor="middle" fill="#5a6a7a" font-size="11" letter-spacing="2">COLD SKY · 外太空　~3 K</text>
+          <line x1="40" y1="40" x2="420" y2="40" stroke="#c2ccd6" stroke-width="1" stroke-dasharray="3 5"/>
+          <circle cx="92" cy="110" r="24" fill="#F5B301" fill-opacity=".22" stroke="#E0A100" stroke-width="1.6"/>
+          <g stroke="#E0A100" stroke-width="1.6" stroke-linecap="round"><line x1="123.0" y1="110.0" x2="131.0" y2="110.0"/><line x1="113.9" y1="131.9" x2="119.6" y2="137.6"/><line x1="92.0" y1="141.0" x2="92.0" y2="149.0"/><line x1="70.1" y1="131.9" x2="64.4" y2="137.6"/><line x1="61.0" y1="110.0" x2="53.0" y2="110.0"/><line x1="70.1" y1="88.1" x2="64.4" y2="82.4"/><line x1="92.0" y1="79.0" x2="92.0" y2="71.0"/><line x1="113.9" y1="88.1" x2="119.6" y2="82.4"/></g>
+          <line x1="110" y1="132" x2="186" y2="296" stroke="#E0A100" stroke-width="2" stroke-linecap="round" marker-end="url(#ah-yellow)"/>
+          <line x1="192" y1="296" x2="256" y2="158" stroke="#E0A100" stroke-width="2" stroke-linecap="round" marker-end="url(#ah-yellow)"/>
+          <text x="268" y="150" fill="#B8860B" font-size="10.5" letter-spacing="1">SOLAR</text>
+          <text x="268" y="165" fill="#B8860B" font-size="10.5" letter-spacing="1">REFLECT</text>
+          <g stroke="#1E63C6" stroke-width="2" fill="none" stroke-linecap="round" marker-end="url(#ah-blue)">
+            <path d="M332 296 q7 -10 0 -20 q-7 -10 0 -20 q7 -10 0 -20 q-7 -10 0 -20 q7 -10 0 -20 q-7 -10 0 -20 q7 -10 0 -20 q-7 -10 0 -20"/>
+            <path d="M368 296 q7 -10 0 -20 q-7 -10 0 -20 q7 -10 0 -20 q-7 -10 0 -20 q7 -10 0 -20 q-7 -10 0 -20 q7 -10 0 -20 q-7 -10 0 -20"/>
+          </g>
+          <text x="306" y="98" fill="#1E63C6" font-size="10.5" letter-spacing="1">IR EMISSION</text>
+          <text x="306" y="113" fill="#1E63C6" font-size="10.5" letter-spacing="1">8–13 μm WINDOW</text>
+          <rect x="64" y="302" width="340" height="30" fill="#dbe7fb" stroke="#1E63C6" stroke-width="1.6"/>
+          <text x="234" y="321" text-anchor="middle" fill="#164e9e" font-size="11" letter-spacing="1" font-weight="700">PDRC COATING · 塗層</text>
+          <rect x="64" y="332" width="340" height="62" fill="url(#hatch)" stroke="#1E63C6" stroke-width="1.6"/>
+          <rect x="160" y="353" width="148" height="20" fill="#fff" fill-opacity=".88"/>
+          <text x="234" y="367" text-anchor="middle" fill="#164e9e" font-size="11" letter-spacing="1">SUBSTRATE · 基材</text>
+          <g stroke="#8b97a5" stroke-width="1">
+            <line x1="48" y1="304" x2="48" y2="330" marker-start="url(#ah-blue)" marker-end="url(#ah-blue)" stroke="#1E63C6"/>
+            <line x1="43" y1="302" x2="54" y2="302"/><line x1="43" y1="332" x2="54" y2="332"/>
+          </g>
+          <text x="28" y="321" fill="#5a6a7a" font-size="10">t</text>
+          <text x="230" y="446" text-anchor="middle" fill="#8b97a5" font-size="10" letter-spacing="2">FIG. 1 — PASSIVE DAYTIME RADIATIVE COOLING</text>
+        </svg>
+
+        <!-- FIG.2 · photocatalytic water splitting -->
+        <svg class="hero-diagram diagram-b" viewBox="0 0 460 470" fill="none" aria-hidden="true"
+             font-family="'Space Mono', ui-monospace, monospace">
+          <defs>
+            <marker id="ah-blue2" markerWidth="9" markerHeight="9" refX="6.5" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M1,1 L8,4.5 L1,8 Z" fill="#1E63C6"/></marker>
+            <marker id="ah-yellow2" markerWidth="9" markerHeight="9" refX="6.5" refY="4.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M1,1 L8,4.5 L1,8 Z" fill="#E0A100"/></marker>
+            <pattern id="hatch2" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="9" stroke="#9db4dd" stroke-width="1"/></pattern>
+            <clipPath id="cat-clip"><circle cx="172" cy="252" r="104"/></clipPath>
+          </defs>
+          <text x="230" y="26" text-anchor="middle" fill="#5a6a7a" font-size="11" letter-spacing="2">PHOTOCATALYSIS · 光催化</text>
+          <line x1="40" y1="40" x2="420" y2="40" stroke="#c2ccd6" stroke-width="1" stroke-dasharray="3 5"/>
+          <circle cx="84" cy="100" r="22" fill="#F5B301" fill-opacity=".22" stroke="#E0A100" stroke-width="1.6"/>
+          <g stroke="#E0A100" stroke-width="1.6" stroke-linecap="round"><line x1="113.0" y1="100.0" x2="121.0" y2="100.0"/><line x1="104.5" y1="120.5" x2="110.2" y2="126.2"/><line x1="84.0" y1="129.0" x2="84.0" y2="137.0"/><line x1="63.5" y1="120.5" x2="57.8" y2="126.2"/><line x1="55.0" y1="100.0" x2="47.0" y2="100.0"/><line x1="63.5" y1="79.5" x2="57.8" y2="73.8"/><line x1="84.0" y1="71.0" x2="84.0" y2="63.0"/><line x1="104.5" y1="79.5" x2="110.2" y2="73.8"/></g>
+          <circle cx="172" cy="252" r="104" fill="#eef4fc" stroke="#1E63C6" stroke-width="1.6"/>
+          <rect x="68" y="212" width="208" height="80" fill="url(#hatch2)" clip-path="url(#cat-clip)"/>
+          <text x="172" y="388" text-anchor="middle" fill="#164e9e" font-size="11" letter-spacing="1">PHOTOCATALYST · 光觸媒</text>
+          <line x1="78" y1="212" x2="290" y2="212" stroke="#1E63C6" stroke-width="2.4" stroke-linecap="round" marker-end="url(#ah-blue2)"/>
+          <line x1="78" y1="292" x2="290" y2="292" stroke="#1E63C6" stroke-width="2.4" stroke-linecap="round" marker-end="url(#ah-blue2)"/>
+          <text x="92" y="204" fill="#1E63C6" font-size="11">CB</text>
+          <text x="92" y="310" fill="#1E63C6" font-size="11">VB</text>
+          <path d="M238 207 l10 5 l-10 5 z" fill="#1E63C6"/>
+          <path d="M238 287 l10 5 l-10 5 z" fill="#1E63C6"/>
+          <line x1="204" y1="212" x2="204" y2="292" stroke="#8b97a5" stroke-width="1" stroke-dasharray="3 3"/>
+          <text x="210" y="257" fill="#5a6a7a" font-size="11">Eg</text>
+          <line x1="170" y1="290" x2="170" y2="217" stroke="#E0A100" stroke-width="2.6" marker-end="url(#ah-yellow2)"/>
+          <circle cx="184" cy="212" r="5.5" fill="#1E63C6"/>
+          <text x="190" y="204" fill="#1E63C6" font-size="11">e⁻</text>
+          <circle cx="170" cy="292" r="5.5" fill="#fff" stroke="#1E63C6" stroke-width="1.6"/>
+          <text x="178" y="310" fill="#1E63C6" font-size="11">h⁺</text>
+          <path d="M84 130 C62 190 74 250 160 289" stroke="#E0A100" stroke-width="2" fill="none" stroke-linecap="round" marker-end="url(#ah-yellow2)"/>
+          <text x="44" y="206" fill="#B8860B" font-size="11" letter-spacing="1">hν</text>
+          <text x="302" y="206" fill="#5a6a7a" font-size="11" letter-spacing="1">還原 REDUCTION</text>
+          <text x="302" y="224" fill="#164e9e" font-size="11" font-weight="700">4H⁺ + 4e⁻ → 2H₂</text>
+          <text x="302" y="286" fill="#5a6a7a" font-size="11" letter-spacing="1">氧化 OXIDATION</text>
+          <text x="302" y="304" fill="#164e9e" font-size="11" font-weight="700">2H₂O + 4h⁺ → O₂ + 4H⁺</text>
+          <text x="230" y="446" text-anchor="middle" fill="#8b97a5" font-size="10" letter-spacing="2">FIG. 2 — PHOTOCATALYTIC WATER SPLITTING</text>
+        </svg>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+
+    <!-- Area 01 -->
+    <div class="area">
+      <div class="area-grid with-fig">
+        <div class="area-body">
+          <div class="area-num">01 / PHOTOCATALYSIS</div>
+          <h2 class="area-title">光觸媒能源轉換<small>Photocatalytic Energy Conversion</small></h2>
+          <p class="zh">利用光觸媒可有效地將光能轉化為化學能，透過光催化水分解反應產氫、並降解環境中的污染物。本團隊以二氧化鈦（TiO₂）複合材料為主體，搭配鈣鈦礦結構與摻雜工程（如 La、Zr 摻雜），調控能隙與載子行為，提升光催化效率與穩定性。</p>
+          <p class="en">Photocatalysts efficiently convert light into chemical energy — producing hydrogen through water splitting and degrading pollutants. We build TiO₂-based composites together with perovskite structures and dopant engineering (e.g. La, Zr) to tune the bandgap and charge behaviour for higher photocatalytic efficiency and stability.</p>
+          <ul class="area-tags">
+            <li>產氫 Hydrogen Production</li>
+            <li>光催化水分解 Water Splitting</li>
+            <li>污染物降解 Pollutant Degradation</li>
+            <li>二氧化鈦複合材料 TiO₂ Composites</li>
+            <li>鈣鈦礦氧化物 Perovskite Oxides</li>
+          </ul>
+        </div>
+        <div class="area-figure has-svg"><svg viewBox="0 0 480 420" role="img" aria-label="光催化降解揮發性有機物示意圖" xmlns="http://www.w3.org/2000/svg"><defs>
+<marker id="lg1-ah" markerWidth="9" markerHeight="9" refX="6.5" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M1,1 L8,4.5 L1,8 Z" fill="context-stroke"/></marker>
+<pattern id="lg1-hatch" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="9" stroke="#9db4dd" stroke-width="1"/></pattern>
+<clipPath id="lg1-clip"><circle cx="240" cy="222" r="82"/></clipPath></defs>
+<rect width="480" height="420" fill="#ffffff"/>
+<line x1="36" y1="46" x2="444" y2="46" stroke="#c2ccd6" stroke-width="1" stroke-dasharray="3 5"/>
+<text x="240" y="30" font-family="'Space Mono', ui-monospace, monospace" font-size="11" fill="#5a6a7a" text-anchor="middle" letter-spacing="2">VOC + O₂ → CO₂ + H₂O</text>
+<circle cx="78" cy="104" r="22" fill="#F5B301" fill-opacity=".22" stroke="#E0A100" stroke-width="1.6"/><g stroke="#E0A100" stroke-width="1.6" stroke-linecap="round"><line x1="107.0" y1="104.0" x2="115.0" y2="104.0"/><line x1="98.5" y1="124.5" x2="104.2" y2="130.2"/><line x1="78.0" y1="133.0" x2="78.0" y2="141.0"/><line x1="57.5" y1="124.5" x2="51.8" y2="130.2"/><line x1="49.0" y1="104.0" x2="41.0" y2="104.0"/><line x1="57.5" y1="83.5" x2="51.8" y2="77.8"/><line x1="78.0" y1="75.0" x2="78.0" y2="67.0"/><line x1="98.5" y1="83.5" x2="104.2" y2="77.8"/></g>
+<text x="116" y="80" font-family="'Space Mono', ui-monospace, monospace" font-size="15" fill="#B8860B" font-weight="700">hν</text>
+<g stroke="#E0A100" stroke-width="1.8" stroke-dasharray="6 5" stroke-linecap="round"><path d="M104,124 L172,172" marker-end="url(#lg1-ah)"/><path d="M116,118 L184,164" marker-end="url(#lg1-ah)"/><path d="M92,132 L162,182" marker-end="url(#lg1-ah)"/></g>
+<circle cx="240" cy="222" r="96" fill="none" stroke="#c2ccd6" stroke-width="1" stroke-dasharray="2 6"/>
+<circle cx="240" cy="222" r="82" fill="#eef4fc" stroke="#1E63C6" stroke-width="1.6"/>
+<rect x="150" y="194" width="180" height="58" fill="url(#lg1-hatch)" clip-path="url(#lg1-clip)"/>
+<line x1="165" y1="194" x2="315" y2="194" stroke="#1E63C6" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="165" y1="252" x2="315" y2="252" stroke="#1E63C6" stroke-width="2.4" stroke-linecap="round"/>
+<text x="240" y="182" font-family="'Space Mono', ui-monospace, monospace" font-size="12" fill="#1E63C6" text-anchor="middle">CB  e⁻</text>
+<text x="240" y="272" font-family="'Space Mono', ui-monospace, monospace" font-size="12" fill="#1E63C6" text-anchor="middle">VB  h⁺</text>
+<path d="M240,250 L240,200" stroke="#E0A100" stroke-width="2.6" marker-end="url(#lg1-ah)"/>
+<circle cx="240" cy="252" r="5" fill="#fff" stroke="#1E63C6" stroke-width="1.6"/>
+<g stroke="#5a6a7a" stroke-width="1.6"><polyline points="30.0,203.0 42.0,196.0 54.0,203.0 66.0,196.0" fill="none" stroke-linejoin="round"/><circle cx="30.0" cy="203.0" r="4.2" fill="#fff"/><circle cx="42.0" cy="196.0" r="4.2" fill="#fff"/><circle cx="54.0" cy="203.0" r="4.2" fill="#fff"/><circle cx="66.0" cy="196.0" r="4.2" fill="#fff"/></g><g stroke="#5a6a7a" stroke-width="1.6"><polyline points="52.0,232.0 62.3,226.0 72.6,232.0 83.0,226.0" fill="none" stroke-linejoin="round"/><circle cx="52.0" cy="232.0" r="3.6" fill="#fff"/><circle cx="62.3" cy="226.0" r="3.6" fill="#fff"/><circle cx="72.6" cy="232.0" r="3.6" fill="#fff"/><circle cx="83.0" cy="226.0" r="3.6" fill="#fff"/></g><g stroke="#5a6a7a" stroke-width="1.6"><polyline points="28.0,257.2 36.9,252.0 45.8,257.2 54.6,252.0" fill="none" stroke-linejoin="round"/><circle cx="28.0" cy="257.2" r="3.1" fill="#fff"/><circle cx="36.9" cy="252.0" r="3.1" fill="#fff"/><circle cx="45.8" cy="257.2" r="3.1" fill="#fff"/><circle cx="54.6" cy="252.0" r="3.1" fill="#fff"/></g>
+<text x="30" y="290" font-family="'Space Mono', ui-monospace, monospace" font-size="12" fill="#164e9e" font-weight="700">VOCs</text>
+<g stroke="#1E63C6" stroke-width="2" stroke-linecap="round"><path d="M100,222 L148,222" marker-end="url(#lg1-ah)"/><path d="M330,206 L374,188" marker-end="url(#lg1-ah)"/><path d="M330,238 L374,256" marker-end="url(#lg1-ah)"/></g>
+<g stroke="#1E63C6" stroke-width="1.6"><circle cx="400.0" cy="180" r="6.0" fill="#fff"/><circle cx="428.0" cy="180" r="6.0" fill="#fff"/><circle cx="414" cy="180" r="7.4" fill="#1E63C6"/></g>
+<g stroke-width="1.6"><circle cx="412" cy="262" r="8" fill="#1E63C6" stroke="#1E63C6"/><circle cx="403.5" cy="269" r="4.6" fill="#fff" stroke="#8b97a5"/><circle cx="420.5" cy="269" r="4.6" fill="#fff" stroke="#8b97a5"/></g>
+<text x="414" y="158" font-family="'Space Mono', ui-monospace, monospace" font-size="12" fill="#164e9e" text-anchor="middle" font-weight="700">CO₂</text>
+<text x="412" y="294" font-family="'Space Mono', ui-monospace, monospace" font-size="12" fill="#164e9e" text-anchor="middle" font-weight="700">H₂O</text>
+<text x="240" y="344" font-family="'Space Mono', ui-monospace, monospace" font-size="12" fill="#164e9e" text-anchor="middle" font-weight="700">TiO₂ / MOF-derived photocatalyst</text>
+<rect x="60" y="366" width="360" height="26" fill="#dbe7fb" stroke="#1E63C6" stroke-width="1.6"/>
+<text x="240" y="383" font-family="'Space Mono', ui-monospace, monospace" font-size="10" fill="#164e9e" text-anchor="middle" letter-spacing="1">PHOTOCATALYTIC FLUIDIZED BED / COATING</text>
+</svg><span class="fig-cap">光催化降解揮發性有機物 · PHOTOCATALYTIC VOC DEGRADATION</span></div>
+      </div>
+    </div>
+
+    <!-- Area 02 -->
+    <div class="area">
+      <div class="area-grid with-fig">
+        <div class="area-body">
+          <div class="area-num">02 / RADIATIVE COOLING</div>
+          <h2 class="area-title">輻射冷卻材料<small>Radiative Cooling Materials</small></h2>
+          <p class="zh">物體可透過大氣窗口（8–13 μm 波段）以輻射方式與外太空進行熱交換而達到降溫。本團隊改質雲母（mica）基材料，調整其能隙特性以增加 7–14 μm 波段的輻射放熱能力，達成低於環境溫度的被動式日間輻射冷卻，並延伸應用於建築塗層與航空器等領域。</p>
+          <p class="en">Objects can exchange heat with outer space by radiating through the atmospheric window (8–13 μm), cooling below ambient temperature. We modify mica-based materials by tuning their bandgap to enhance radiative emission in the 7–14 μm band, achieving passive daytime radiative cooling with applications from building coatings to aircraft.</p>
+          <ul class="area-tags">
+            <li>被動式日間冷卻 Passive Daytime Cooling</li>
+            <li>大氣窗口 Atmospheric Window</li>
+            <li>雲母基塗層 Mica-based Coatings</li>
+            <li>低於環境溫度 Sub-ambient Cooling</li>
+            <li>航空器應用 Aircraft Applications</li>
+          </ul>
+        </div>
+        <div class="area-figure has-svg"><svg viewBox="0 0 480 420" role="img" aria-label="被動式日間輻射冷卻塗料示意圖" xmlns="http://www.w3.org/2000/svg"><defs>
+<marker id="lg2-ah" markerWidth="9" markerHeight="9" refX="6.5" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M1,1 L8,4.5 L1,8 Z" fill="context-stroke"/></marker>
+<pattern id="lg2-hatch" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="9" stroke="#9db4dd" stroke-width="1"/></pattern>
+</defs>
+<rect width="480" height="420" fill="#ffffff"/>
+<line x1="36" y1="46" x2="444" y2="46" stroke="#c2ccd6" stroke-width="1" stroke-dasharray="3 5"/>
+<circle cx="52" cy="22" r="1.6" fill="#c2ccd6"/><circle cx="112" cy="34" r="1.2" fill="#c2ccd6"/><circle cx="356" cy="20" r="1.8" fill="#c2ccd6"/><circle cx="404" cy="34" r="1.3" fill="#c2ccd6"/><circle cx="436" cy="18" r="1.4" fill="#c2ccd6"/><circle cx="76" cy="36" r="1.1" fill="#c2ccd6"/><circle cx="330" cy="36" r="1.1" fill="#c2ccd6"/>
+<text x="240" y="30" font-family="'Space Mono', ui-monospace, monospace" font-size="11" fill="#5a6a7a" text-anchor="middle" letter-spacing="2">OUTER SPACE ~3 K</text>
+<circle cx="82" cy="112" r="22" fill="#F5B301" fill-opacity=".22" stroke="#E0A100" stroke-width="1.6"/><g stroke="#E0A100" stroke-width="1.6" stroke-linecap="round"><line x1="111.0" y1="112.0" x2="119.0" y2="112.0"/><line x1="102.5" y1="132.5" x2="108.2" y2="138.2"/><line x1="82.0" y1="141.0" x2="82.0" y2="149.0"/><line x1="61.5" y1="132.5" x2="55.8" y2="138.2"/><line x1="53.0" y1="112.0" x2="45.0" y2="112.0"/><line x1="61.5" y1="91.5" x2="55.8" y2="85.8"/><line x1="82.0" y1="83.0" x2="82.0" y2="75.0"/><line x1="102.5" y1="91.5" x2="108.2" y2="85.8"/></g>
+<text x="122" y="92" font-family="'Space Mono', ui-monospace, monospace" font-size="11" fill="#B8860B" font-weight="700" letter-spacing="1">SUNLIGHT</text>
+<path d="M100,132 L196,284" stroke="#E0A100" stroke-width="2" stroke-linecap="round" marker-end="url(#lg2-ah)"/>
+<path d="M202,284 L258,152" stroke="#E0A100" stroke-width="2" stroke-dasharray="6 5" stroke-linecap="round" marker-end="url(#lg2-ah)"/>
+<text x="238" y="240" font-family="'Space Mono', ui-monospace, monospace" font-size="10" fill="#B8860B">reflected</text>
+<g fill="none" stroke="#1E63C6" stroke-width="2" stroke-linecap="round"><path d="M308,282 q7,-10 0,-20 q-7,-10 0,-20 q7,-10 0,-20 q-7,-10 0,-20 q7,-10 0,-20 q-7,-10 0,-20 q7,-10 0,-20 q-7,-10 0,-20" marker-end="url(#lg2-ah)"/><path d="M338,282 q7,-10 0,-20 q-7,-10 0,-20 q7,-10 0,-20 q-7,-10 0,-20 q7,-10 0,-20 q-7,-10 0,-20 q7,-10 0,-20 q-7,-10 0,-20" marker-end="url(#lg2-ah)"/><path d="M368,282 q7,-10 0,-20 q-7,-10 0,-20 q7,-10 0,-20 q-7,-10 0,-20 q7,-10 0,-20 q-7,-10 0,-20 q7,-10 0,-20 q-7,-10 0,-20" marker-end="url(#lg2-ah)"/></g>
+<text x="296" y="86" font-family="'Space Mono', ui-monospace, monospace" font-size="12" fill="#1E63C6" font-weight="700">IR 8–13 μm</text>
+<text x="296" y="102" font-family="'Space Mono', ui-monospace, monospace" font-size="10" fill="#5a6a7a">atmospheric window</text>
+<g transform="translate(428,164)">
+  <rect x="-5.5" y="0" width="11" height="80" rx="5.5" fill="#fff" stroke="#5a6a7a" stroke-width="1.4"/>
+  <rect x="-2.5" y="44" width="5" height="42" fill="#1E63C6"/>
+  <circle cx="0" cy="88" r="10" fill="#1E63C6" stroke="#5a6a7a" stroke-width="1.4"/>
+</g>
+<text x="428" y="150" font-family="'Space Mono', ui-monospace, monospace" font-size="10" fill="#1E63C6" text-anchor="middle" font-weight="700">T &lt; T_amb</text>
+<rect x="60" y="288" width="360" height="32" fill="#dbe7fb" stroke="#1E63C6" stroke-width="1.6"/><circle cx="84" cy="300" r="6" fill="#fff" stroke="#1E63C6" stroke-width="1"/><circle cx="110" cy="309" r="4" fill="#fff" stroke="#1E63C6" stroke-width="1"/><circle cx="136" cy="299" r="5" fill="#fff" stroke="#1E63C6" stroke-width="1"/><circle cx="164" cy="310" r="6" fill="#fff" stroke="#1E63C6" stroke-width="1"/><circle cx="192" cy="301" r="4" fill="#fff" stroke="#1E63C6" stroke-width="1"/><circle cx="218" cy="308" r="5" fill="#fff" stroke="#1E63C6" stroke-width="1"/><circle cx="246" cy="300" r="6" fill="#fff" stroke="#1E63C6" stroke-width="1"/><circle cx="274" cy="310" r="4" fill="#fff" stroke="#1E63C6" stroke-width="1"/><circle cx="300" cy="301" r="5" fill="#fff" stroke="#1E63C6" stroke-width="1"/><circle cx="328" cy="309" r="6" fill="#fff" stroke="#1E63C6" stroke-width="1"/><circle cx="356" cy="300" r="4" fill="#fff" stroke="#1E63C6" stroke-width="1"/><circle cx="382" cy="308" r="5" fill="#fff" stroke="#1E63C6" stroke-width="1"/><circle cx="404" cy="301" r="4" fill="#fff" stroke="#1E63C6" stroke-width="1"/>
+<rect x="60" y="320" width="360" height="48" fill="url(#lg2-hatch)" stroke="#1E63C6" stroke-width="1.6"/>
+<rect x="158" y="334" width="164" height="20" fill="#fff" fill-opacity=".88"/>
+<text x="240" y="348" font-family="'Space Mono', ui-monospace, monospace" font-size="10" fill="#164e9e" text-anchor="middle" letter-spacing="1">BUILDING / AIRCRAFT</text>
+<text x="240" y="396" font-family="'Space Mono', ui-monospace, monospace" font-size="12" fill="#164e9e" text-anchor="middle" font-weight="700">▲ Radiative cooling coating</text>
+</svg><span class="fig-cap">輻射冷卻塗料 · RADIATIVE COOLING COATINGS</span></div>
+      </div>
+    </div>
+
+    <!-- Area 03 -->
+    <div class="area">
+      <div class="area-grid with-fig">
+        <div class="area-body">
+          <div class="area-num">03 / CO₂ SEPARATION MEMBRANES</div>
+          <h2 class="area-title">MOF 混合基質薄膜與二氧化碳分離<small>MOF Mixed-Matrix Membranes for CO₂ Separation</small></h2>
+          <p class="zh">將金屬有機框架（MOF）分散於高分子中製成混合基質薄膜（MMM），結合 MOF 規則孔洞對 CO₂ 的選擇性吸附，以及高分子薄膜易於大面積製作的優點，應用於燃燒後煙道氣的 CO₂/N₂ 分離與碳捕捉。本團隊以 UTSA-16、ZIF-8 等 MOF 搭配 PDMS、Pebax 高分子，透過雙金屬團簇改質、原位成長與粒子形貌調控，改善填料與高分子的界面相容性，同時提升 CO₂ 透過率與選擇性。</p>
+          <p class="en">We disperse metal–organic frameworks (MOFs) in polymers to make mixed-matrix membranes (MMMs) that combine the CO₂-selective pores of MOFs with the processability of polymer films, targeting CO₂/N₂ separation and post-combustion carbon capture. Using MOFs such as UTSA-16 and ZIF-8 with PDMS and Pebax, we apply bimetallic-cluster modification, in-situ growth and morphology control to improve filler–polymer compatibility and raise both CO₂ permeability and selectivity.</p>
+          <ul class="area-tags">
+            <li>二氧化碳／氮氣分離 CO₂/N₂ Separation</li>
+            <li>混合基質薄膜 Mixed-Matrix Membranes</li>
+            <li>MOF 填料 UTSA-16 · ZIF-8</li>
+            <li>高分子基材 PDMS / Pebax</li>
+            <li>碳捕捉 Carbon Capture</li>
+          </ul>
+        </div>
+        <div class="area-figure has-svg"><svg viewBox="0 0 480 420" role="img" aria-label="金屬有機框架混合基質薄膜分離二氧化碳示意圖" xmlns="http://www.w3.org/2000/svg"><defs>
+<marker id="lg3-ah" markerWidth="9" markerHeight="9" refX="6.5" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M1,1 L8,4.5 L1,8 Z" fill="context-stroke"/></marker>
+<pattern id="lg3-hatch" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="9" stroke="#9db4dd" stroke-width="1"/></pattern>
+</defs>
+<rect width="480" height="420" fill="#ffffff"/>
+<line x1="36" y1="46" x2="444" y2="46" stroke="#c2ccd6" stroke-width="1" stroke-dasharray="3 5"/>
+<text x="40" y="30" font-family="'Space Mono', ui-monospace, monospace" font-size="11" fill="#164e9e" font-weight="700" letter-spacing="1">FEED  CO₂ / N₂</text>
+<text x="440" y="30" font-family="'Space Mono', ui-monospace, monospace" font-size="11" fill="#164e9e" text-anchor="end" font-weight="700" letter-spacing="1">PERMEATE  CO₂</text>
+<rect x="190" y="68" width="100" height="276" fill="#eef4fc" stroke="#1E63C6" stroke-width="1.6"/>
+<g stroke="#1E63C6" stroke-width="1.6" stroke-linecap="round"><line x1="212" y1="92" x2="212" y2="320"/><line x1="240" y1="92" x2="240" y2="320"/><line x1="268" y1="92" x2="268" y2="320"/><line x1="212" y1="92" x2="268" y2="92"/><line x1="212" y1="130" x2="268" y2="130"/><line x1="212" y1="168" x2="268" y2="168"/><line x1="212" y1="206" x2="268" y2="206"/><line x1="212" y1="244" x2="268" y2="244"/><line x1="212" y1="282" x2="268" y2="282"/><line x1="212" y1="320" x2="268" y2="320"/></g><rect x="205.5" y="85.5" width="13" height="13" rx="2" fill="#fdf1cc" stroke="#E0A100" stroke-width="1.6"/><rect x="205.5" y="123.5" width="13" height="13" rx="2" fill="#fdf1cc" stroke="#E0A100" stroke-width="1.6"/><rect x="205.5" y="161.5" width="13" height="13" rx="2" fill="#fdf1cc" stroke="#E0A100" stroke-width="1.6"/><rect x="205.5" y="199.5" width="13" height="13" rx="2" fill="#fdf1cc" stroke="#E0A100" stroke-width="1.6"/><rect x="205.5" y="237.5" width="13" height="13" rx="2" fill="#fdf1cc" stroke="#E0A100" stroke-width="1.6"/><rect x="205.5" y="275.5" width="13" height="13" rx="2" fill="#fdf1cc" stroke="#E0A100" stroke-width="1.6"/><rect x="205.5" y="313.5" width="13" height="13" rx="2" fill="#fdf1cc" stroke="#E0A100" stroke-width="1.6"/><rect x="233.5" y="85.5" width="13" height="13" rx="2" fill="#fdf1cc" stroke="#E0A100" stroke-width="1.6"/><rect x="233.5" y="123.5" width="13" height="13" rx="2" fill="#fdf1cc" stroke="#E0A100" stroke-width="1.6"/><rect x="233.5" y="161.5" width="13" height="13" rx="2" fill="#fdf1cc" stroke="#E0A100" stroke-width="1.6"/><rect x="233.5" y="199.5" width="13" height="13" rx="2" fill="#fdf1cc" stroke="#E0A100" stroke-width="1.6"/><rect x="233.5" y="237.5" width="13" height="13" rx="2" fill="#fdf1cc" stroke="#E0A100" stroke-width="1.6"/><rect x="233.5" y="275.5" width="13" height="13" rx="2" fill="#fdf1cc" stroke="#E0A100" stroke-width="1.6"/><rect x="233.5" y="313.5" width="13" height="13" rx="2" fill="#fdf1cc" stroke="#E0A100" stroke-width="1.6"/><rect x="261.5" y="85.5" width="13" height="13" rx="2" fill="#fdf1cc" stroke="#E0A100" stroke-width="1.6"/><rect x="261.5" y="123.5" width="13" height="13" rx="2" fill="#fdf1cc" stroke="#E0A100" stroke-width="1.6"/><rect x="261.5" y="161.5" width="13" height="13" rx="2" fill="#fdf1cc" stroke="#E0A100" stroke-width="1.6"/><rect x="261.5" y="199.5" width="13" height="13" rx="2" fill="#fdf1cc" stroke="#E0A100" stroke-width="1.6"/><rect x="261.5" y="237.5" width="13" height="13" rx="2" fill="#fdf1cc" stroke="#E0A100" stroke-width="1.6"/><rect x="261.5" y="275.5" width="13" height="13" rx="2" fill="#fdf1cc" stroke="#E0A100" stroke-width="1.6"/><rect x="261.5" y="313.5" width="13" height="13" rx="2" fill="#fdf1cc" stroke="#E0A100" stroke-width="1.6"/>
+<g stroke="#8b97a5" stroke-width="1.6" fill="#fff"><circle cx="111.2" cy="82" r="7"/><circle cx="124.8" cy="82" r="7"/></g><g stroke="#1E63C6" stroke-width="1.6"><circle cx="56.0" cy="118" r="6.0" fill="#fff"/><circle cx="84.0" cy="118" r="6.0" fill="#fff"/><circle cx="70" cy="118" r="7.4" fill="#1E63C6"/></g><g stroke="#8b97a5" stroke-width="1.6" fill="#fff"><circle cx="137.2" cy="152" r="7"/><circle cx="150.8" cy="152" r="7"/></g><g stroke="#8b97a5" stroke-width="1.6" fill="#fff"><circle cx="55.2" cy="192" r="7"/><circle cx="68.8" cy="192" r="7"/></g><g stroke="#1E63C6" stroke-width="1.6"><circle cx="114.0" cy="232" r="6.0" fill="#fff"/><circle cx="142.0" cy="232" r="6.0" fill="#fff"/><circle cx="128" cy="232" r="7.4" fill="#1E63C6"/></g><g stroke="#8b97a5" stroke-width="1.6" fill="#fff"><circle cx="65.2" cy="276" r="7"/><circle cx="78.8" cy="276" r="7"/></g><g stroke="#8b97a5" stroke-width="1.6" fill="#fff"><circle cx="133.2" cy="316" r="7"/><circle cx="146.8" cy="316" r="7"/></g>
+<g stroke="#1E63C6" stroke-width="1.6"><circle cx="344.0" cy="132" r="6.0" fill="#fff"/><circle cx="372.0" cy="132" r="6.0" fill="#fff"/><circle cx="358" cy="132" r="7.4" fill="#1E63C6"/></g><g stroke="#1E63C6" stroke-width="1.6"><circle cx="400.0" cy="206" r="6.0" fill="#fff"/><circle cx="428.0" cy="206" r="6.0" fill="#fff"/><circle cx="414" cy="206" r="7.4" fill="#1E63C6"/></g><g stroke="#1E63C6" stroke-width="1.6"><circle cx="342.0" cy="280" r="6.0" fill="#fff"/><circle cx="370.0" cy="280" r="6.0" fill="#fff"/><circle cx="356" cy="280" r="7.4" fill="#1E63C6"/></g>
+<g stroke="#1E63C6" stroke-width="2" stroke-dasharray="6 5" stroke-linecap="round"><path d="M96,119 L332,131" marker-end="url(#lg3-ah)"/><path d="M154,230 L388,208" marker-end="url(#lg3-ah)"/></g>
+<g stroke="#E0A100" stroke-width="2.2" stroke-linecap="round"><path d="M160,316 L180,316"/><path d="M165,308 L177,324 M177,308 L165,324"/></g>
+<text x="40" y="372" font-family="'Space Mono', ui-monospace, monospace" font-size="10" fill="#B8860B">N₂ retained</text>
+<text x="440" y="372" font-family="'Space Mono', ui-monospace, monospace" font-size="10" fill="#1E63C6" text-anchor="end">CO₂ selective</text>
+<text x="240" y="372" font-family="'Space Mono', ui-monospace, monospace" font-size="11" fill="#164e9e" text-anchor="middle" font-weight="700">MOF / PDMS–Pebax</text>
+<text x="240" y="390" font-family="'Space Mono', ui-monospace, monospace" font-size="10" fill="#5a6a7a" text-anchor="middle">mixed-matrix membrane</text>
+</svg><span class="fig-cap">MOF 薄膜分離二氧化碳 · MOF MEMBRANES FOR CO₂ SEPARATION</span></div>
+      </div>
+    </div>
+
+  </section>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand footer-col">
+        <div class="zh">先進材料與能源工程實驗室</div>
+        <div class="en">Advanced Materials &amp; Energy Engineering Lab</div>
+      </div>
+      <div class="footer-col">
+        <h4><span class="dot">·</span> 地址 Location</h4>
+        <p>70101 <span class="nw">台南市東區大學路1號</span></p>
+        <p><span class="nw">成功大學</span> <span class="nw">工程科學系</span></p>
+        <p>No.1, University Rd., Tainan, Taiwan</p>
+      </div>
+      <div class="footer-col">
+        <h4><span class="dot">·</span> 聯絡 Contact</h4>
+        <p><a href="mailto:huangcw@gs.ncku.edu.tw">huangcw@gs.ncku.edu.tw</a></p>
+        <p>+886-6-2757575 #63335</p>
+      </div>
+      <div class="footer-col">
+        <h4><span class="dot">·</span> 快速連結 Links</h4>
+        <ul>
+          <li><a href="https://www.es.ncku.edu.tw/esncku/zh/home" target="_blank" rel="noopener">工程科學系 Dept. of ES</a></li>
+          <li><a href="https://www.ncku.edu.tw/" target="_blank" rel="noopener">國立成功大學 NCKU</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">© 2026 ADVANCED MATERIALS &amp; ENERGY ENGINEERING LAB · NCKU</div>
+  </footer>
+
+</body>
+</html>

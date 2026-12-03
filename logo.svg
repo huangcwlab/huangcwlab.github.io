@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="先進材料與能源工程實驗室 logo">
+  <!-- 先進材料與能源工程實驗室 · 標誌
+       六角晶格（觸媒／MOF 材料結構）在右上角開了一個口，中心是有立體感的金色光球（光觸媒、能源），
+       另一顆金色光點從光球彈出、跳著從開口離開——彈跳的軌跡是一個不對稱、手寫感的小寫 w，
+       代表能量的轉換與釋放（輻射冷卻）。 -->
+  <defs>
+    <linearGradient id="lab-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1b56ad"/>
+      <stop offset=".55" stop-color="#0e2c52"/>
+      <stop offset="1" stop-color="#071a33"/>
+    </linearGradient>
+    <radialGradient id="lab-sun" cx=".36" cy=".32" r=".75">
+      <stop offset="0" stop-color="#FFF1B8"/>
+      <stop offset=".5" stop-color="#F5B301"/>
+      <stop offset="1" stop-color="#D99700"/>
+    </radialGradient>
+    <linearGradient id="lab-trail" gradientUnits="userSpaceOnUse" x1="40" y1="34" x2="55" y2="22">
+      <stop offset="0" stop-color="#FFD766" stop-opacity=".6"/>
+      <stop offset="1" stop-color="#FFD766" stop-opacity="1"/>
+    </linearGradient>
+    <style>
+      .hop { animation: hop 4.2s linear infinite; }
+      .trail { stroke-dasharray: 1; animation: trail 4.2s linear infinite; }
+      /* 光點沿著 W 彈出去：落下加速、彈起減速，停在終點 */
+      @keyframes hop {
+        0%, 54% { transform: translate(0, 0); }
+        54.01% { transform: translate(-15.20px, 14.40px); }
+        55.25% { transform: translate(-14.59px, 15.80px); }
+        56.50% { transform: translate(-13.74px, 17.07px); }
+        57.75% { transform: translate(-12.55px, 18.02px); }
+        59.00% { transform: translate(-11.07px, 18.26px); }
+        60.25% { transform: translate(-9.71px, 17.60px); }
+        61.50% { transform: translate(-8.73px, 16.43px); }
+        62.75% { transform: translate(-8.05px, 15.06px); }
+        64.00% { transform: translate(-7.60px, 13.60px); }
+        65.17% { transform: translate(-6.83px, 15.41px); }
+        66.33% { transform: translate(-5.42px, 16.65px); }
+        67.50% { transform: translate(-3.64px, 16.80px); }
+        68.67% { transform: translate(-2.15px, 15.94px); }
+        69.83% { transform: translate(-1.10px, 14.67px); }
+        71.00% { transform: translate(-0.35px, 13.30px); }
+        72.17% { transform: translate(0.19px, 11.92px); }
+        73.33% { transform: translate(0.56px, 10.55px); }
+        74.50% { transform: translate(0.66px, 8.96px); }
+        75.67% { transform: translate(0.60px, 7.30px); }
+        76.83% { transform: translate(0.46px, 5.69px); }
+        78.00% { transform: translate(0.30px, 4.23px); }
+        79.17% { transform: translate(0.17px, 2.97px); }
+        80.33% { transform: translate(0.07px, 1.93px); }
+        81.50% { transform: translate(0.02px, 1.13px); }
+        82.67% { transform: translate(-0.00px, 0.54px); }
+        83.83% { transform: translate(-0.00px, 0.16px); }
+        85.00% { transform: translate(0.00px, 0.00px); }
+        85.01%, 100% { transform: translate(0, 0); }
+      }
+      @keyframes trail {
+        0%, 54% { stroke-dashoffset: 0; }
+        54.01% { stroke-dashoffset: 1.000; }
+        55.25% { stroke-dashoffset: 0.955; }
+        56.50% { stroke-dashoffset: 0.909; }
+        57.75% { stroke-dashoffset: 0.864; }
+        59.00% { stroke-dashoffset: 0.818; }
+        60.25% { stroke-dashoffset: 0.773; }
+        61.50% { stroke-dashoffset: 0.727; }
+        62.75% { stroke-dashoffset: 0.682; }
+        64.00% { stroke-dashoffset: 0.636; }
+        65.17% { stroke-dashoffset: 0.577; }
+        66.33% { stroke-dashoffset: 0.521; }
+        67.50% { stroke-dashoffset: 0.467; }
+        68.67% { stroke-dashoffset: 0.415; }
+        69.83% { stroke-dashoffset: 0.366; }
+        71.00% { stroke-dashoffset: 0.319; }
+        72.17% { stroke-dashoffset: 0.275; }
+        73.33% { stroke-dashoffset: 0.234; }
+        74.50% { stroke-dashoffset: 0.196; }
+        75.67% { stroke-dashoffset: 0.160; }
+        76.83% { stroke-dashoffset: 0.128; }
+        78.00% { stroke-dashoffset: 0.098; }
+        79.17% { stroke-dashoffset: 0.072; }
+        80.33% { stroke-dashoffset: 0.049; }
+        81.50% { stroke-dashoffset: 0.030; }
+        82.67% { stroke-dashoffset: 0.015; }
+        83.83% { stroke-dashoffset: 0.005; }
+        85.00% { stroke-dashoffset: 0.000; }
+        85.01%, 100% { stroke-dashoffset: 0; }
+      }
+      @media (prefers-reduced-motion: reduce) { .hop, .trail { animation: none; } }
+    </style>
+  </defs>
+  <rect width="64" height="64" rx="15" fill="url(#lab-bg)"/>
+  <!-- 六角晶格：右上角留開口 -->
+  <path d="M41.5,14.5 L32,9 L12,20.5 L12,43.5 L32,55 L52,43.5 L52,36"
+        fill="none" stroke="#fff" stroke-width="4.4" stroke-linejoin="round" stroke-linecap="round"/>
+  <!-- 彈跳軌跡：手寫感的小寫 w，從中心光球右緣出發（起筆壓在光球底下），
+       第一個彎小、第二個彎大，最後一筆是一條不回勾的平滑弧線，直直甩上去接到光點 -->
+  <path class="trail" pathLength="1"
+        d="M37,31 C39,36.6 43.2,36 44.6,30.2 C45.8,35.5 53.2,36 53.8,19.4"
+        fill="none" stroke="url(#lab-trail)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+  <!-- 中心的光 -->
+  <circle cx="32" cy="32" r="9" fill="url(#lab-sun)"/>
+  <!-- 離開晶格的光點 -->
+  <circle class="hop" cx="52.2" cy="16.6" r="4.1" fill="#FFD766"/>
+</svg>
