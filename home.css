@@ -365,3 +365,11 @@
   .home [data-reveal] { opacity: 1; transform: none; transition: none; }
   .home .pillar, .home .news-row, .home .news-row .arrow, .home .btn .arr { transition: none; }
 }
+
+/* 首頁底部：加入我們／合作洽談 兩張卡，各有一排按鈕 */
+.home .cta + .cta { margin-top: 24px; }
+.home .cta .cta-btns { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+.home .cta .en + .en { margin-top: 6px; font-size: .98rem; }
+.home .cta .btn-ghost { background: transparent; border-color: rgba(255, 255, 255, .45); color: #fff; }
+.home .cta .btn-ghost:hover { background: #fff; border-color: #fff; color: var(--navy); }
+@media (max-width: 640px) { .home .cta .cta-btns { width: 100%; } }
